@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102d26">
+  <meta name="description" content="ProyecLab XL: emprendimientos, servicios y lugares de Sausal.">
+
+  <title>ProyecLab XL | Sausal</title>
+
+  <!-- ICONO SVG INTEGRADO -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23102d26'/%3E%3Ctext x='50' y='68' font-size='62' font-weight='bold' text-anchor='middle' fill='%23aaff00'%3EP%3C/text%3E%3C/svg%3E">
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOGO VECTORIAL -->
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="proyeclab-logo" viewBox="0 0 540 180">
+
+    <defs>
+      <linearGradient id="greenP" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#063d25"/>
+        <stop offset="1" stop-color="#00a64f"/>
+      </linearGradient>
+
+      <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#baff00"/>
+        <stop offset="1" stop-color="#00a53c"/>
+      </linearGradient>
+
+      <linearGradient id="pin" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ff493d"/>
+        <stop offset="1" stop-color="#d90000"/>
+      </linearGradient>
+    </defs>
+
+    <!-- LETRA P -->
+    <path d="M20 145 L30 28 Q32 12 49 12 H105
+      Q160 12 160 65 Q160 112 108 112 H65 L62 145 Z"
+      fill="url(#greenP)" stroke="#062d1b" stroke-width="5"/>
+
+    <path d="M70 42 H105 Q128 42 128 64
+      Q128 83 105 83 H67 Z" fill="white"/>
+
+    <!-- HOJA -->
+    <path d="M58 125 Q68 74 132 49
+      Q122 101 58 125 Z" fill="url(#leaf)"/>
+
+    <path d="M62 119 Q91 88 122 60"
+      fill="none" stroke="white" stroke-width="3"/>
+
+    <!-- MAPA -->
+    <path d="M12 151 L48 130 L91 150 L126 130 L166 150"
+      fill="#00a5e9" stroke="white" stroke-width="4"/>
+
+    <path d="M48 130 L91 150 L104 137 L72 126 Z"
+      fill="#b5f000"/>
+
+    <path d="M91 150 L126 130 L166 150 L126 157 Z"
+      fill="#ffca00"/>
+
+    <!-- PIN DE UBICACIÓN -->
+    <path d="M35 91 C35 65 72 65 72 91
+      C72 109 53 127 53 127
+      C53 127 35 109 35 91 Z"
+      fill="url(#pin)" stroke="white" stroke-width="3"/>
+
+    <circle cx="53.5" cy="90" r="8" fill="white"/>
+
+    <!-- NOMBRE -->
+    <text x="185" y="83"
+      font-family="Arial, sans-serif"
+      font-size="53"
+      font-weight="900"
+      fill="#103b27">Proyec<tspan fill="#78ce00">Lab</tspan></text>
+
+    <!-- XL -->
+    <text x="380" y="148"
+      font-family="Arial, sans-serif"
+      font-size="67"
+      font-weight="900"
+      font-style="italic"
+      fill="#65c900"
+      stroke="#103b27"
+      stroke-width="2">XL</text>
+
+    <path d="M185 103 Q300 115 375 105"
+      stroke="#159447"
+      stroke-width="5"
+      fill="none"
+      stroke-linecap="round"/>
+
+    <text x="185" y="137"
+      font-family="Arial, sans-serif"
+      font-size="17"
+      font-weight="700"
+      fill="#176b4d">SAUSAL · EMPRENDIMIENTO · COMUNIDAD</text>
+
+  </symbol>
+</svg>
+
+<header class="header">
+
+  <a href="#inicio" class="brand" aria-label="ProyecLab XL">
+    <svg class="logo-svg" role="img" aria-label="ProyecLab XL">
+      <use href="#proyeclab-logo"/>
+    </svg>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle"
+    aria-label="Abrir menú" aria-expanded="false">☰</button>
+
+  <nav id="nav">
+    <a href="#inicio">Inicio</a>
+    <a href="#historia">Historia</a>
+    <a href="#emprendimientos">Emprendimientos</a>
+    <a href="#lugares">Lugares</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+</header>
+
+<main>
+
+  <!-- INICIO -->
+  <section class="hero" id="inicio">
+
+    <div class="hero-content">
+      <span class="eyebrow">SAUSAL · LA LIBERTAD</span>
+
+      <h1>Descubre el talento de <span>Sausal</span></h1>
+
+      <p>
+        Conoce los emprendimientos, servicios y lugares
+        que forman parte de nuestra comunidad.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#emprendimientos" class="btn primary">
+          Explorar emprendimientos
+        </a>
+
+        <a href="#historia" class="btn secondary">
+          Conocer Sausal
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-decoration">
+      <svg class="hero-logo" aria-hidden="true">
+        <use href="#proyeclab-logo"/>
+      </svg>
+      <span>Tradición · Cultura · Emprendimiento</span>
+    </div>
+
+  </section>
+
+  <!-- HISTORIA -->
+  <section class="section history" id="historia">
+
+    <div class="section-heading">
+      <span class="eyebrow">NUESTRA IDENTIDAD</span>
+      <h2>La historia de <span>Sausal</span></h2>
+    </div>
+
+    <div class="history-card">
+
+      <div class="history-icon">🌿</div>
+
+      <div>
+        <h3>Un pueblo con historia y tradición</h3>
+
+        <p>
+          Sausal es una comunidad del distrito de Chicama,
+          provincia de Ascope, departamento de La Libertad.
+          Su identidad está relacionada con la agricultura,
+          sus tradiciones y el esfuerzo de sus habitantes.
+        </p>
+
+        <p>
+          Sus pobladores contribuyen al desarrollo de la
+          localidad mediante sus actividades económicas,
+          sociales y culturales.
+        </p>
+
+        <p>
+          ProyecLab XL busca dar a conocer los emprendimientos,
+          servicios y espacios de Sausal, promoviendo el
+          reconocimiento del talento local y facilitando
+          el acceso a información de interés para la población.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EMPRENDIMIENTOS -->
+  <section class="section" id="emprendimientos">
+
+    <div class="section-heading">
+      <span class="eyebrow">APOYA LO LOCAL</span>
+      <h2>Emprendimientos</h2>
+      <p>Encuentra negocios y servicios de nuestra comunidad.</p>
+    </div>
+
+    <div class="search-area">
+      <input
+        id="searchInput"
+        type="search"
+        placeholder="Buscar un emprendimiento..."
+        aria-label="Buscar emprendimientos">
+    </div>
+
+    <div class="filters">
+      <button class="filter active" data-category="Todos">Todos</button>
+      <button class="filter" data-category="Comida">Comida</button>
+      <button class="filter" data-category="Servicios">Servicios</button>
+      <button class="filter" data-category="Comercio">Comercio</button>
+      <button class="filter" data-category="Otros">Otros</button>
+    </div>
+
+    <div class="cards-grid" id="businessGrid"></div>
+
+    <p class="empty-message" id="emptyMessage" hidden>
+      No se encontraron resultados.
+    </p>
+
+  </section>
+
+  <!-- LUGARES -->
+  <section class="section places-section" id="lugares">
+
+    <div class="section-heading">
+      <span class="eyebrow">CONOCE NUESTRA LOCALIDAD</span>
+      <h2>Lugares de Sausal</h2>
+      <p>Espacios importantes para nuestra comunidad.</p>
+    </div>
+
+    <div class="places-grid">
+
+      <article class="place-card">
+        <div class="place-icon">🌳</div>
+        <h3>Parques</h3>
+        <p>Espacios de encuentro y recreación.</p>
+        <a target="_blank" rel="noopener"
+          href="https://www.google.com/maps/search/?api=1&query=parques+Sausal+La+Libertad">
+          Ver en Google Maps ↗
+        </a>
+      </article>
+
+      <article class="place-card">
+        <div class="place-icon">🏫</div>
+        <h3>Colegios y escuelas</h3>
+        <p>Centros educativos de la localidad.</p>
+        <a target="_blank" rel="noopener"
+          href="https://www.google.com/maps/search/?api=1&query=colegios+Sausal+La+Libertad">
+          Ver en Google Maps ↗
+        </a>
+      </article>
+
+      <article class="place-card">
+        <div class="place-icon">🧒</div>
+        <h3>Jardines</h3>
+        <p>Espacios dedicados a la educación inicial.</p>
+        <a target="_blank" rel="noopener"
+          href="https://www.google.com/maps/search/?api=1&query=jardines+Sausal+La+Libertad">
+          Ver en Google Maps ↗
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact-section" id="contacto">
+
+    <div>
+      <span class="eyebrow">FORMAMOS COMUNIDAD</span>
+
+      <h2>¿Conoces un emprendimiento de Sausal?</h2>
+
+      <p>
+        Ayúdanos a dar a conocer los negocios y servicios locales.
+      </p>
+    </div>
+
+    <a id="whatsappButton" class="btn whatsapp"
+      href="#" target="_blank" rel="noopener">
+      Contactar por WhatsApp
+    </a>
+
+  </section>
+
+</main>
+
+<!-- PIE DE PÁGINA -->
+<footer class="footer">
+
+  <a href="#inicio" class="footer-brand" aria-label="Volver al inicio">
+    <svg class="footer-logo" aria-hidden="true">
+      <use href="#proyeclab-logo"/>
+    </svg>
+  </a>
+
+  <p>Promoviendo el talento y los emprendimientos de Sausal.</p>
+
+  <p class="copyright">
+    © 2026 ProyecLab XL. Proyecto educativo de EPT.
+  </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
