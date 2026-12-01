@@ -1,0 +1,13 @@
+
+{
+  "name": "ProyecLab XL",
+  "short_name": "ProyecLab",
+  "description": "Plataforma de emprendimientos, servicios y lugares de Sausal.",
+  "lang": "es",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f8f3",
+  "theme_color": "#102d26"
+}
